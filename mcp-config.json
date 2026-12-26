@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cbamfolio": {
+      "type": "http",
+      "url": "https://cbamfolio.com/api/mcp"
+    }
+  }
+}
